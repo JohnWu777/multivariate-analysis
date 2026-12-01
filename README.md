@@ -7,7 +7,7 @@
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-16A34A?style=flat-square)
 ![Sustainable Mobility](https://img.shields.io/badge/Sustainable_Mobility-0891B2?style=flat-square)
 
-[English](#english) | [繁體中文](#traditional-chinese)
+[English](#introduction) | [繁體中文](#traditional-chinese)
 
 ## Introduction
 
@@ -57,6 +57,8 @@ flowchart TD
 
 #### 1. Commuter segmentation
 
+![Commuter segmentation: sample counts, proportions and group means](04-bike-commuting-project/assets/commuter-segmentation.svg)
+
 The final report identifies two clusters (k = 2) with a silhouette score of **0.526**, the highest among k = 2–5 tested. Figures 2–3 show the silhouette comparison and distance–time clusters.
 
 | Metric | Longer commute | Shorter commute |
@@ -73,6 +75,8 @@ Welch ANOVA indicates a difference in stated cycling willingness (F = 5.012, p =
 
 #### 3. Principal component analysis
 
+![PCA explained variance: 27 indicators reduced to four components](04-bike-commuting-project/assets/pca-explained-variance.svg)
+
 The 27 survey indicators are reduced to four components, retaining **64.4% of total variance** (KMO = 0.913). The labels below follow the group's interpretation in the final report.
 
 | Component | Interpretation | Explained variance |
@@ -86,6 +90,8 @@ The 27 survey indicators are reduced to four components, retaining **64.4% of to
 These are exploratory component labels, not validated latent constructs.
 
 #### 4. Feature selection and model evaluation
+
+![Random forest feature importance: seven selected features](04-bike-commuting-project/assets/random-forest-feature-importance.svg)
 
 Random forest impurity-based feature importance highlights road quality, safety, paid/free bicycle carriage on public transit, energy/carbon saving, employer encouragement and affordability. These seven features are explored in a subsequent LDA experiment.
 
@@ -174,6 +180,8 @@ Other cases also retain original exploratory cells: the MANOVA normality checks 
 
 #### 1. 通勤者分群與差異分析
 
+![通勤者分群：樣本數、比例及群組平均值](04-bike-commuting-project/assets/commuter-segmentation.svg)
+
 以通勤距離及時間進行 K-means，報告比較 k = 2–5，最佳分群數為 2，Silhouette Score = **0.526**。
 
 | 指標 | 長通勤者 | 短通勤者 |
@@ -190,6 +198,8 @@ Welch ANOVA 結果為 F = 5.012、p = 0.0269、partial η² = 0.0187。長通勤
 
 #### 3. 主成分分析與關鍵構面
 
+![主成分分析：四個主成分的解釋變異](04-bike-commuting-project/assets/pca-explained-variance.svg)
+
 將 27 項問卷指標萃取為四個主成分，KMO = 0.913，累積解釋變異為 **64.4%**。以下保留原報告的構面命名。
 
 | 主成分 | 構面名稱 | 解釋變異 |
@@ -203,6 +213,8 @@ Welch ANOVA 結果為 F = 5.012、p = 0.0269、partial η² = 0.0187。長通勤
 上述構面為探索性解讀，尚非經驗證的量測模型。
 
 #### 4. 隨機森林特徵選擇與分類
+
+![隨機森林特徵重要性：七項選取特徵](04-bike-commuting-project/assets/random-forest-feature-importance.svg)
 
 原始報告及程式探索道路品質、安全性、自行車付費／免費攜帶上公共運輸、節能減碳、主管鼓勵、價格可負擔性等七項特徵。
 
@@ -238,6 +250,7 @@ multivariate-analysis/
 ├── 02-discriminant-analysis/
 ├── 03-principal-component-analysis/
 ├── 04-bike-commuting-project/
+│   └── assets/  # Portfolio figures
 ├── archive/
 ├── requirements.txt
 └── README.md
