@@ -9,7 +9,7 @@
 
 [English](#english) | [繁體中文](#traditional-chinese)
 
-## English
+## Introduction
 
 ### About this portfolio
 
@@ -145,9 +145,7 @@ Other cases also retain original exploratory cells: the MANOVA normality checks 
 
 <a id="traditional-chinese"></a>
 
-## 繁體中文
-
-### 作品集介紹
+## 專案介紹
 
 本作品集收錄國立陽明交通大學研究所多變量分析與應用課程的四個分析案例，使用 Python 進行統計推論、機器學習及資料視覺化，展示從資料前處理、研究問題設定、方法選擇到結果解讀的分析能力。
 
