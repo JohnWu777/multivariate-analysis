@@ -157,6 +157,12 @@ Other cases also retain original exploratory cells: the MANOVA normality checks 
 
 以「自行車通勤行為與永續交通」為核心專題，連結運輸規劃、淨零減碳與資料驅動決策；相關方法亦可延伸至供應鏈管理、營運績效與永續指標分析。
 
+### 📊 Interactive Dashboard — 自行車通勤分析
+
+[**View Interactive Dashboard｜開啟互動式分析儀表板**](https://johnwu777.github.io/multivariate-analysis/)
+
+![Dashboard Preview](docs/dashboard.png)
+
 ### 作品導覽
 
 | 作品 | 主要分析方法 | 代表成果 |
